@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1B4332"/>
+  <circle cx="256" cy="256" r="196" fill="#FAF9F6"/>
+  <circle cx="256" cy="256" r="184" stroke="#4D7C0F" stroke-width="10"/>
+  <path d="M168 320C168 232 216 172 288 156C272 216 244 268 188 308C228 298 286 274 334 214C344 274 316 336 254 352C214 362 182 346 168 320Z" fill="#2D6A4F"/>
+  <text x="256" y="276" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="112" fill="#1B4332">AK</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "AK Ayurveda",
+  "description": "Authentic 52-Herb AK Ayurveda Chyawanprash, Ayurvedic Herbs Encyclopedia, Wellness Blog, Vaidya Consultation, and Online Store from Churu, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
